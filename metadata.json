@@ -1,0 +1,5 @@
+{
+  "name": "KRISHIRAKSHAK AI",
+  "description": "Advanced plant disease detection and treatment recommendation system using AI vision.",
+  "requestFramePermissions": ["camera"]
+}

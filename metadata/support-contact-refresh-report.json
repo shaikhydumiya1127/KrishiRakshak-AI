@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-02-23T08:42:28.525Z",
+  "rows": [
+    {
+      "key": "India-National",
+      "label": "Govt of India Agriculture Contact",
+      "url": "https://agricoop.gov.in/en/contact-us",
+      "fetched": false,
+      "status": "fetch failed",
+      "phones": [],
+      "emails": [],
+      "extractedAt": "2026-02-23T08:42:17.814Z"
+    },
+    {
+      "key": "Karnataka",
+      "label": "Karnataka Agriculture Department",
+      "url": "https://raitamitra.karnataka.gov.in/english",
+      "fetched": true,
+      "status": "ok",
+      "phones": [
+        "1771836138",
+        "1755773395",
+        "1757333943",
+        "1721387305",
+        "1607505887",
+        "1607505856",
+        "1607505804",
+        "1607505709",
+        "1556622410",
+        "00000087",
+        "1800-425-3553",
+        "1800 425 3553"
+      ],
+      "emails": [
+        "pd.webportal@karnataka.gov.in"
+      ],
+      "extractedAt": "2026-02-23T08:42:17.906Z"
+    },
+    {
+      "key": "Maharashtra",
+      "label": "Maharashtra Agriculture Contact",
+      "url": "https://krishi.maharashtra.gov.in/1013/Contact-Us",
+      "fetched": true,
+      "status": "ok",
+      "phones": [
+        "27117261",
+        "0100-9743-408",
+        "59974903-3646-41",
+        "634-1371-41",
+        "4003-8656-916"
+      ],
+      "emails": [
+        "comm.agripune-mh@gov.in"
+      ],
+      "extractedAt": "2026-02-23T08:42:17.907Z"
+    },
+    {
+      "key": "Telangana",
+      "label": "Telangana Agriculture Department",
+      "url": "https://agri.telangana.gov.in/",
+      "fetched": true,
+      "status": "ok",
+      "phones": [
+        "04448263",
+        "926062225",
+        "04602468",
+        "888891033",
+        "01320333931",
+        "1333333333333333",
+        "33333333333",
+        "999998888999999999999999",
+        "9999989999",
+        "33333372",
+        "817133971"
+      ],
+      "emails": [],
+      "extractedAt": "2026-02-23T08:42:17.908Z"
+    },
+    {
+      "key": "Andhra-Pradesh",
+      "label": "Andhra Pradesh Agriculture Department",
+      "url": "https://agri.ap.gov.in/",
+      "fetched": false,
+      "status": "fetch failed",
+      "phones": [],
+      "emails": [],
+      "extractedAt": "2026-02-23T08:42:17.909Z"
+    },
+    {
+      "key": "Tamil-Nadu",
+      "label": "Tamil Nadu Government Portal",
+      "url": "https://www.tn.gov.in/",
+      "fetched": true,
+      "status": "ok",
+      "phones": [
+        "535644 14",
+        "202301 15",
+        "0677952 16",
+        "00151652 17",
+        "979934 18",
+        "2024765896162689264",
+        "2024733598650421267",
+        "2024443676328423621",
+        "19426176"
+      ],
+      "emails": [],
+      "extractedAt": "2026-02-23T08:42:17.910Z"
+    }
+  ]
+}
